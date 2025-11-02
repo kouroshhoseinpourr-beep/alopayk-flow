@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<!-- saved from url=(0077)file:///D:/AloPeyk%20%20%E2%80%93%20ACQ%20&%20Promotions%20(Interactive).html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AloPeyk – Recruitment &amp; Promotions (Interactive, Orthogonal Arrows)</title>
+<style>
+  :root { --ops:#2563EB; --eng:#16A34A; --trg:#F59E0B; --bg:#f8fafc; --lane-ops:#EFF6FF; --lane-eng:#ECFDF5; }
+  body { margin:0; font-family: Inter, Arial, system-ui, -apple-system, Segoe UI, Roboto; background: var(--bg); }
+  .wrap { max-width:1280px; margin: 40px auto; padding: 0 16px; }
+  .hints { color:#555; font-size:14px; margin-bottom:16px }
+  .board { position:relative; height: 980px; background:#fff; border:1px solid #e5e7eb; border-radius:16px; overflow:hidden; }
+  .lane { position:absolute; top:0; bottom:0; width:420px; }
+  .lane.ops { left:0; background: var(--lane-ops); border-right:1px solid #c7d2fe; }
+  .lane.eng { right:0; background: var(--lane-eng); border-left:1px solid #bbf7d0; }
+  .lane-label { position:absolute; top:8px; font-weight:600; font-size:14px; }
+  .lane-label.ops { left:8px; color:#1d4ed8; }
+  .lane-label.eng { right:8px; color:#166534; }
+  .card { position:absolute; background:#fff; border:1px solid #e5e7eb; border-radius:16px; padding:14px; box-shadow:0 6px 20px rgba(0,0,0,.06); z-index:1; }
+  .meta { margin-top:4px; }
+  .pill { display:inline-block; padding:2px 8px; font-size:12px; border-radius:999px; border:1px solid #e5e7eb; background:#f8fafc; margin-right:6px; }
+  .owner { float:right; background:#16A34A; color:#fff; border-radius:12px; padding:2px 8px; font-size:12px }
+  .owner.ops { background: var(--ops); } .owner.eng { background: var(--eng); } .owner.trg { background: var(--trg); }
+  .toggle { font-size:12px; text-decoration:underline; cursor:pointer; color:#374151 }
+  .chips { margin-top:8px; max-height:120px; overflow:auto }
+  .chip { display:inline-block; margin:4px 6px 0 0; padding:2px 8px; border-radius:10px; font-size:12px; border:1px solid #e5e7eb; background:#f8fafc }
+  svg.arrow { position:absolute; left:0; top:0; overflow:visible; pointer-events:none; z-index:0; }
+  .legend { position:absolute; left:8px; bottom:8px; background:rgba(255,255,255,0.9); border:1px solid #e5e7eb; border-radius:12px; padding:10px; font-size:12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>AloPeyk – Acquisition &amp; Promotions (Interactive)</h1>
+  <div class="hints">Click cards to expand city lists. ACQ: Field/Online → Signup Prize → 14 Days After Register → Promotions.</div>
+  <div class="board">
+    <div class="lane ops"></div>
+    <div class="lane eng"></div>
+    <div class="lane-label ops">Operations</div>
+    <div class="lane-label eng">Fleet Engagement</div>
+    <svg class="arrow" width="100%" height="100%">
+      <defs><marker id="arr" markerWidth="6" markerHeight="6" refX="5.5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#111"></path></marker></defs>
+      <path d="M 400 145 L 440 145 L 440 215 L 460 215" stroke="#2563EB" stroke-width="1.6" fill="none" marker-end="url(#arr)"></path>
+      <path d="M 400 305 L 450 305 L 450 230 L 460 230" stroke="#2563EB" stroke-width="1.6" fill="none" marker-end="url(#arr)"></path>
+      <path d="M 625 250 L 625 360" stroke="#2563EB" stroke-width="1.6" fill="none" marker-end="url(#arr)"></path>
+      <path d="M 790 400 L 860 400 L 860 120 L 870 120" stroke="#16A34A" stroke-width="1.6" fill="none" marker-end="url(#arr)"></path>
+      <path d="M 790 400 L 860 400 L 860 340 L 870 340" stroke="#16A34A" stroke-width="1.6" fill="none" marker-end="url(#arr)"></path>
+      <path d="M 790 400 L 860 400 L 860 560 L 870 560" stroke="#16A34A" stroke-width="1.6" fill="none" marker-end="url(#arr)"></path>
+    </svg>
+    <div class="card" style="left:40px; top:80px; width:360px" data-key="field">
+      <div class="owner ops">Owner: Operations</div>
+      <div class="title" style="color:#1e3a8a; font-weight:600">Field Funnel</div>
+      <div class="meta"><span class="pill">Promoter</span> <span class="pill">Active Cities(20 City)</span></div>
+      <div class="toggle">Active Cities(20 City)</div>
+      <div class="chips" hidden=""></div>
+    </div>
+
+    <div class="card" style="left:40px; top:260px; width:360px" data-key="online">
+      <div class="owner ops">Owner: Operations</div>
+      <div class="title" style="color:#1e3a8a; font-weight:600">Online Funnel</div>
+      <div class="meta"><span class="pill">Online signup</span> <span class="pill">Active Cities(All Cities)</span></div>
+      <div class="toggle">Active Cities(All Cities)</div>
+      <div class="chips" hidden=""></div>
+    </div>
+
+    <div class="card" style="left:460px; top:170px; width:330px" data-key="signup">
+      <div class="owner ops">Owner: Operations</div>
+      <div class="title" style="color:#1e3a8a; font-weight:600">Signup Prize</div>
+      <div class="meta"><span class="pill">Active Cities(20 City)</span></div>
+      <div class="toggle">Active Cities(20 City)</div>
+      <div class="chips" hidden=""></div>
+    </div>
+
+    <div class="card" style="left:460px; top:360px; width:330px" data-key="trigger">
+      <div class="title" style="color:#92400e; font-weight:600">14 Days After Register</div>
+      <div class="meta"><span class="pill">Promotion Activation Trigger</span></div>
+    </div>
+
+    <div class="card" style="left:880px; top:80px; width:360px" data-key="long">
+      <div class="owner eng">Owner: Fleet Engagement</div>
+      <div class="title" style="color:#065f46; font-weight:600">Long-Term Promotions</div>
+      <div class="meta"><span class="pill">Request by: Operations</span> <span class="pill">Active Cities(27 City)</span></div>
+      <div class="toggle">Active Cities(27 City)</div>
+      <div class="chips" hidden=""></div>
+    </div>
+
+    <div class="card" style="left:880px; top:300px; width:360px" data-key="short">
+      <div class="owner eng">Owner: Fleet Engagement</div>
+      <div class="title" style="color:#065f46; font-weight:600">Short-Term Promotions</div>
+      <div class="meta"><span class="pill">Active Cities(12 City)</span></div>
+      <div class="toggle">Active Cities(12 City)</div>
+      <div class="chips" hidden=""></div>
+    </div>
+
+    <div class="card" style="left:880px; top:520px; width:360px" data-key="perf">
+      <div class="owner eng">Owner: Fleet Engagement</div>
+      <div class="title" style="color:#065f46; font-weight:600">Performance Promotions</div>
+      <div class="meta"><span class="pill">Request by: Fleet Performance</span> <span class="pill">Active Cities(1 City)</span></div>
+      <div class="toggle">Active Cities(1 City)</div>
+      <div class="chips" hidden=""></div>
+    </div>
+    <div class="legend">
+      <div>• Acquisition (Field/Online) → Signup Prize → 14 Days After Register → Promotions</div>
+      <div>• Blue = Operations, Green = Fleet Engagement, Amber = Trigger</div>
+      <div>• Click a card to expand/collapse the city list</div>
+    </div>
+  </div>
+</div>
+<script>
+  const CITIES = {"field": ["Tehran", "Mashhad", "Ahvaz", "Karaj", "Shiraz", "Isfahan", "Parand", "Qom", "Eslamshahr", "Tabriz", "Kermanshah", "Pardis", "Yazd", "Rasht", "Hamedan", "Qazvin", "Zahedan", "Urmia", "Kerman", "Bandar Abbas"], "signup": ["Tehran", "Mashhad", "Ahvaz", "Karaj", "Shiraz", "Isfahan", "Parand", "Qom", "Eslamshahr", "Tabriz", "Kermanshah", "Pardis", "Yazd", "Rasht", "Hamedan", "Qazvin", "Zahedan", "Urmia", "Kerman", "Bandar Abbas"], "long": ["Tehran", "Mashhad", "Ahvaz", "Karaj", "Shiraz", "Isfahan", "Parand", "Qom", "Eslamshahr", "Tabriz", "Kermanshah", "Pardis", "Yazd", "Rasht", "Hamedan", "Qazvin", "Zahedan", "Urmia", "Birjand", "Kerman", "Kashan", "Gorgan", "Khorramabad", "Ardabil", "Semnan", "Zanjan", "Bandar Abbas"], "short": ["Tehran", "Mashhad", "Ahvaz", "Karaj", "Shiraz", "Isfahan", "Parand", "Eslamshahr", "Tabriz", "Yazd", "Kerman", "Bandar Abbas"], "perf": ["Tehran"]};
+  function mountCard(key, node) {
+    const chips = node.querySelector('.chips');
+    const toggle = node.querySelector('.toggle');
+    if (!toggle) return;
+    const list = (key==='online')? ['All Cities'] : CITIES[key];
+    toggle.addEventListener('click', () => {
+      const isHidden = chips.hasAttribute('hidden');
+      if (isHidden) {
+        chips.removeAttribute('hidden');
+        chips.innerHTML = list.map(c => `<span class=\"chip\">${c}</span>`).join('');
+      } else {
+        chips.setAttribute('hidden','');
+        chips.innerHTML = '';
+      }
+    });
+  }
+  document.querySelectorAll('.card').forEach(card => mountCard(card.getAttribute('data-key'), card));
+</script>
+
+</body></html>
